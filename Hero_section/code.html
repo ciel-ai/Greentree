@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Greentree Environment | Advancing a Greener Tomorrow</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#52d411",
+              "primary-dark": "#3fa80d",
+              "emerald-accent": "#10b981",
+              "lime-accent": "#a3e635",
+              "background-light": "#f6f8f6",
+              "background-dark": "#162210",
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+        }
+        .dark .glass-effect {
+            background: rgba(22, 34, 16, 0.8);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 glass-effect border-b border-primary/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<!-- Logo -->
+<div class="flex items-center gap-3">
+<div class="bg-primary p-2 rounded-lg text-background-dark">
+<span class="material-symbols-outlined block text-2xl">eco</span>
+</div>
+<span class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Greentree <span class="text-primary">Environment</span></span>
+</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Impact</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center bg-slate-200/50 dark:bg-slate-800/50 rounded-full px-4 py-1.5">
+<span class="material-symbols-outlined text-slate-500 text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-32 lg:w-48 placeholder:text-slate-500" placeholder="Search..." type="text"/>
+</div>
+<button class="bg-primary hover:bg-primary-dark text-background-dark px-6 py-2.5 rounded-full font-bold text-sm transition-all shadow-lg shadow-primary/20">
+                        Join Us
+                    </button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-16 pb-24 lg:pt-32 lg:pb-40">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-emerald-accent/5"></div>
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-lime-accent/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 w-96 h-96 bg-primary/20 rounded-full blur-3xl"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary-dark dark:text-primary font-bold text-xs uppercase tracking-widest mb-8">
+<span class="material-symbols-outlined text-sm">rocket_launch</span>
+                    Tech-Forward Ecology
+                </div>
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8 leading-[1.1]">
+                    Advancing a <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-accent">Greener Tomorrow</span>
+</h1>
+<p class="max-w-2xl mx-auto text-lg md:text-xl text-slate-600 dark:text-slate-400 mb-10 leading-relaxed">
+                    Leading the charge in tech-forward environmental solutions for a sustainable future through data-driven conservation and innovative engineering.
+                </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<button class="w-full sm:w-auto bg-primary hover:bg-primary-dark text-background-dark px-8 py-4 rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                        Explore Our Vision
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="w-full sm:w-auto bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 px-8 py-4 rounded-xl font-bold text-lg transition-all">
+                        View Roadmap
+                    </button>
+</div>
+<!-- Hero Image / Mockup Placeholder -->
+<div class="mt-20 relative max-w-5xl mx-auto">
+<div class="aspect-video rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800 bg-slate-900" data-alt="Futuristic sustainable city with lush vertical gardens and clean technology">
+<img alt="Sustainable Technology" class="w-full h-full object-cover opacity-80" data-alt="Lush green forest canopy with high-tech sensors and solar panels integrated" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjUkU0WntjQDkPY84Oe3o0jzb-SvBIX2naF3c0T0k1y6KEdDy8JnP2kptCYvXKGneTUPJ2FCAGXGAzSxGuerOrTokMZKxKpYO7oeeeQicBHaSO9iFfbujT2lg763HbGmdNsq6OOLuXvzOZcatvZzs3Bi_Gm_hUqehVzFtfwH1k0nRl6B3lkY2v1WQ4y1D5CLS6M3QLrTPkCVsEHq-RnVCDW3z_-TccbK6kEcN7L0U0RLDD-T6LI-E5vKocXNl43l0RGJKlM4zkphfM"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission Statement -->
+<section class="py-24 bg-white dark:bg-slate-900/50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-3xl md:text-4xl font-bold mb-6">Our Mission</h2>
+<p class="text-xl text-slate-600 dark:text-slate-400 leading-relaxed italic border-l-4 border-primary pl-6">
+                            "To integrate cutting-edge technology with ecological preservation, ensuring a thriving planet for generations to come through innovation and action."
+                        </p>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div class="p-6 rounded-2xl bg-background-light dark:bg-background-dark border border-primary/10">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">analytics</span>
+<h3 class="font-bold mb-2">Data Intelligence</h3>
+<p class="text-sm text-slate-500">Using AI to predict and prevent environmental decay.</p>
+</div>
+<div class="p-6 rounded-2xl bg-background-light dark:bg-background-dark border border-primary/10">
+<span class="material-symbols-outlined text-emerald-accent text-4xl mb-4">forest</span>
+<h3 class="font-bold mb-2">Bio-Restoration</h3>
+<p class="text-sm text-slate-500">Accelerating reforestation via automated drone technology.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Services -->
+<section class="py-24">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-5xl font-bold mb-4">Core Services</h2>
+<p class="text-slate-600 dark:text-slate-400">Integrated solutions for a complex ecosystem.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="group relative p-8 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">
+<div class="w-14 h-14 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-background-dark transition-all">
+<span class="material-symbols-outlined text-3xl">solar_power</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Renewable Systems</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6">Smart grid integration and next-gen solar harvesting for urban and rural environments.</p>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">
+                            Learn more <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="group relative p-8 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">
+<div class="w-14 h-14 rounded-2xl bg-emerald-accent/10 text-emerald-accent flex items-center justify-center mb-6 group-hover:bg-emerald-accent group-hover:text-background-dark transition-all">
+<span class="material-symbols-outlined text-3xl">water_drop</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Water Conservation</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6">Nanofiltration and AI-managed irrigation to eliminate resource waste across industries.</p>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">
+                            Learn more <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="group relative p-8 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">
+<div class="w-14 h-14 rounded-2xl bg-lime-accent/10 text-lime-accent flex items-center justify-center mb-6 group-hover:bg-lime-accent group-hover:text-background-dark transition-all">
+<span class="material-symbols-outlined text-3xl">recycling</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Circular Economy</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6">Automated waste sorting and molecular recycling for zero-landfill manufacturing.</p>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">
+                            Learn more <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Global Impact Stats -->
+<section class="py-24 bg-background-dark text-white rounded-[3rem] mx-4 mb-24 overflow-hidden relative">
+<div class="absolute inset-0 opacity-20" data-alt="Abstract glowing network map of the world">
+<div class="absolute inset-0 bg-gradient-to-r from-primary/30 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-5xl font-bold mb-4">Global Impact</h2>
+<p class="text-slate-400">Our real-time metrics across 45 countries.</p>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="text-center">
+<div class="text-5xl md:text-6xl font-black text-primary mb-2">12M+</div>
+<div class="text-sm uppercase tracking-widest text-slate-400">Trees Planted</div>
+</div>
+<div class="text-center">
+<div class="text-5xl md:text-6xl font-black text-lime-accent mb-2">450k</div>
+<div class="text-sm uppercase tracking-widest text-slate-400">Carbon Tons Saved</div>
+</div>
+<div class="text-center">
+<div class="text-5xl md:text-6xl font-black text-emerald-accent mb-2">1.2G</div>
+<div class="text-sm uppercase tracking-widest text-slate-400">Liters Water Purified</div>
+</div>
+<div class="text-center">
+<div class="text-5xl md:text-6xl font-black text-white mb-2">82%</div>
+<div class="text-sm uppercase tracking-widest text-slate-400">Habitat Recovery Rate</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Signup -->
+<section class="py-24">
+<div class="max-w-4xl mx-auto px-4">
+<div class="bg-gradient-to-br from-primary via-lime-accent to-emerald-accent rounded-[2.5rem] p-8 md:p-16 text-center text-background-dark relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="text-3xl md:text-5xl font-black mb-6">Stay Connected</h2>
+<p class="text-lg md:text-xl font-medium mb-10 opacity-90">Get weekly updates on environmental tech and global initiatives.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+<input class="flex-1 px-6 py-4 rounded-2xl bg-white/20 border-white/30 text-white placeholder:text-white/70 focus:ring-2 focus:ring-white/50 border-none backdrop-blur-md" placeholder="Enter your email" type="email"/>
+<button class="bg-background-dark text-white px-8 py-4 rounded-2xl font-bold hover:bg-slate-900 transition-all" type="submit">
+                                Subscribe
+                            </button>
+</form>
+<p class="mt-6 text-xs opacity-75">No spam. Only high-impact green news.</p>
+</div>
+<!-- Decorative shapes -->
+<div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-64 h-64 bg-black/5 rounded-full blur-3xl"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-light dark:bg-background-dark pt-20 pb-10 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="bg-primary p-2 rounded-lg text-background-dark">
+<span class="material-symbols-outlined block text-xl">eco</span>
+</div>
+<span class="text-xl font-bold tracking-tight">Greentree <span class="text-primary">Environment</span></span>
+</div>
+<p class="text-slate-500 max-w-sm mb-6">
+                        Leading the transition to a sustainable economy through high-performance environmental technology and data intelligence.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:bg-primary transition-all group" href="#">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400 group-hover:text-background-dark">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:bg-primary transition-all group" href="#">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400 group-hover:text-background-dark">mail</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:bg-primary transition-all group" href="#">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400 group-hover:text-background-dark">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Solutions</h4>
+<ul class="space-y-4 text-slate-500 text-sm">
+<li><a class="hover:text-primary" href="#">Carbon Capture</a></li>
+<li><a class="hover:text-primary" href="#">Ocean Cleanup</a></li>
+<li><a class="hover:text-primary" href="#">Solar Infrastructure</a></li>
+<li><a class="hover:text-primary" href="#">Smart Cities</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Company</h4>
+<ul class="space-y-4 text-slate-500 text-sm">
+<li><a class="hover:text-primary" href="#">Our Story</a></li>
+<li><a class="hover:text-primary" href="#">Impact Report</a></li>
+<li><a class="hover:text-primary" href="#">Careers</a></li>
+<li><a class="hover:text-primary" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col md:row justify-between items-center gap-4">
+<p class="text-slate-500 text-sm">© 2024 Greentree Environment. All rights reserved.</p>
+<div class="flex gap-8 text-sm text-slate-500">
+<a class="hover:text-primary" href="#">Terms</a>
+<a class="hover:text-primary" href="#">Security</a>
+<a class="hover:text-primary" href="#">Status</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

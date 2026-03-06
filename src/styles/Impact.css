@@ -1,0 +1,110 @@
+/* ══════════════════════════════════════════
+   Impact — DARK section (contrast)
+   ══════════════════════════════════════════ */
+
+.impact {
+    padding: 2.5rem 0;
+    background: var(--bg-white);
+    color: var(--text-heading);
+    position: relative;
+    overflow: hidden;
+    margin-top: 100px;
+}
+
+.impact-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.impact-bg-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(27, 139, 0, 0.05) 0%, transparent 60%);
+}
+
+.impact-bg-blob {
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(50, 212, 17, 0.1), transparent 70%);
+    border-radius: 50%;
+    filter: blur(80px);
+}
+
+.impact-inner {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+}
+
+.impact h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 900;
+    margin-bottom: 0.75rem;
+    color: var(--text-heading);
+}
+
+.impact-subtitle {
+    color: var(--text-body);
+    margin-bottom: 2rem;
+    font-size: 1.05rem;
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 2rem;
+}
+
+.impact-stat {
+    text-align: center;
+}
+
+.impact-stat-value {
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    font-weight: 900;
+    color: var(--primary);
+    margin-bottom: 0.25rem;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.impact-stat:nth-child(2) .impact-stat-value {
+    color: var(--emerald);
+}
+
+.impact-stat:nth-child(3) .impact-stat-value {
+    color: var(--primary-dark);
+}
+
+.impact-stat:nth-child(5) .impact-stat-value {
+    color: var(--text-heading);
+}
+
+.impact-stat-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--text-muted-light);
+}
+
+@media (max-width: 768px) {
+    .impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2.5rem;
+    }
+
+    .impact-stat:last-child {
+        grid-column: span 2;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .impact-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

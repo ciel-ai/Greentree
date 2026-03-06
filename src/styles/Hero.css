@@ -1,0 +1,242 @@
+/* ══════════════════════════════════════════
+   Hero — Wind Turbine Cinematic Slideshow
+   ══════════════════════════════════════════ */
+
+.hero {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 2rem var(--container-px);
+}
+
+/* ── Slideshow Background ── */
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.hero-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    animation: slide-fade 24s ease-in-out infinite;
+    transform: scale(1.05);
+}
+
+.hero-slide:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.hero-slide:nth-child(2) {
+    animation-delay: 6s;
+}
+
+.hero-slide:nth-child(3) {
+    animation-delay: 12s;
+}
+
+.hero-slide:nth-child(4) {
+    animation-delay: 18s;
+}
+
+@keyframes slide-fade {
+    0% {
+        opacity: 0;
+        transform: scale(1.05);
+    }
+
+    5% {
+        opacity: 1;
+        transform: scale(1.02);
+    }
+
+    22% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    27% {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(1.05);
+    }
+}
+
+/* ── Dark Gradient Overlay ── */
+.hero-bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+            rgba(5, 15, 5, 0.4) 0%,
+            rgba(5, 15, 5, 0.6) 50%,
+            rgba(5, 15, 5, 0.85) 100%);
+    z-index: 1;
+}
+
+/* ── Animated SVG Turbines Overlay ── */
+.hero-turbines {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    display: flex;
+    align-items: flex-end;
+}
+
+.turbine {
+    position: absolute;
+    bottom: 0;
+}
+
+.turbine svg {
+    width: 100%;
+    height: 100%;
+    /* Atmospheric blending */
+    filter: drop-shadow(0 0 15px rgba(0, 0, 0, 0.3)) saturate(0.8);
+}
+
+/* Turbine positions & Realism Tweaks */
+.turbine-1 {
+    width: 160px;
+    height: 480px;
+    left: 8%;
+    bottom: -30px;
+    z-index: 5;
+}
+
+.turbine-2 {
+    width: 110px;
+    height: 330px;
+    left: 32%;
+    bottom: 60px;
+    opacity: 0.85;
+    filter: blur(0.5px);
+    /* Depth of field */
+}
+
+.turbine-3 {
+    width: 85px;
+    height: 250px;
+    right: 18%;
+    bottom: 90px;
+    opacity: 0.65;
+    filter: blur(1.2px);
+    /* Distant atmospheric blur */
+}
+
+/* ── Rotating blades animation ── */
+.turbine .blades {
+    animation: spin-blades 7s linear infinite;
+    transform-box: fill-box;
+}
+
+.turbine-1 .blades {
+    animation-duration: 6.2s;
+}
+
+.turbine-2 .blades {
+    animation-duration: 5.5s;
+}
+
+.turbine-3 .blades {
+    animation-duration: 8s;
+}
+
+@keyframes spin-blades {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ── Hero Content ── */
+.hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 800px;
+    text-align: center;
+    padding-bottom: 5vh;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.5rem;
+    color: var(--text-white);
+    text-shadow: 0 4px 30px rgba(0, 0, 0, 0.7);
+}
+
+.hero h1 .green-italic {
+    color: var(--primary-light);
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 0 auto 2.5rem;
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.8;
+    text-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 80vh;
+        padding: 4rem var(--container-px);
+    }
+
+    .turbine-1 {
+        width: 90px;
+        height: 270px;
+        left: 5%;
+        bottom: -10px;
+    }
+
+    .turbine-2 {
+        width: 70px;
+        height: 210px;
+        left: 25%;
+        bottom: 40px;
+    }
+
+    .turbine-3 {
+        display: none;
+    }
+
+    /* Hide distants on mobile for performance/clutter */
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn-primary,
+    .hero-buttons .btn-secondary {
+        width: 100%;
+        max-width: 300px;
+    }
+}

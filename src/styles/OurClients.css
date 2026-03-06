@@ -1,0 +1,71 @@
+/* ══════════════════════════════════════════
+   Our Clients Section
+   ══════════════════════════════════════════ */
+
+.our-clients {
+    padding: 3rem 0;
+    background: var(--bg-white);
+    border-bottom: 1px solid var(--border-light);
+    overflow: hidden;
+}
+
+.clients-title {
+    text-align: center;
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 800;
+    color: var(--text-heading);
+    margin-bottom: 2rem;
+}
+
+.marquee-wrapper {
+    width: 100%;
+    margin: 1.5rem 0;
+    overflow: hidden;
+    position: relative;
+    /* Adding fade masks on the edges for a cleaner look */
+    -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.marquee-content {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    animation: scroll 20s linear infinite;
+}
+
+.client-strip {
+    height: 120px;
+    /* Sensible starting height */
+    width: auto;
+    max-width: none !important;
+    object-fit: contain;
+    margin-right: 40px;
+    /* Space between strips */
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Pause animation on hover */
+.marquee-wrapper:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+@media (max-width: 768px) {
+    .client-strip {
+        height: 80px;
+        margin-right: 20px;
+    }
+
+    .marquee-content {
+        animation: scroll 15s linear infinite;
+    }
+}
